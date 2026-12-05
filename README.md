@@ -64,7 +64,7 @@ I'm an **Electronics Engineering** student who enjoys building things where **ha
 
 ## 🎓 Education
 
-**B.Sc. Electronics Engineering**, Hochschule Hamm-Lippstadt, Germany
+**B.Eng. Electronics Engineering**, Hochschule Hamm-Lippstadt, Germany
 
 <br>
 
